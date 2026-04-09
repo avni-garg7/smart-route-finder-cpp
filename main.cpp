@@ -1,12 +1,7 @@
-// SMART ROUTE FINDER (BEGINNER FRIENDLY)
-// Language: C++
-// Goal: Find shortest path between two locations using Graph + BFS/Dijkstra
-// NOTE: This code is written assuming you are NEW to DSA.
-
 #include <bits/stdc++.h>
 using namespace std;
 
-// We will store graph as: graph[node] = list of (neighbor, distance)
+// graph[node] = list of (neighbor, distance)
 vector<pair<int,int>> graph[100];
 
 int main() {
